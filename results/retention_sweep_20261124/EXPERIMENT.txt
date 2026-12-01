@@ -1,0 +1,39 @@
+Additional retention sweep
+
+Source: https://github.com/takurinchi/earlybird-ts-research-v1.1
+Pinned commit: d762e64b65f4059a315336cdca5fdbfc7732ace9
+Source subtree: source_snapshot (v1.1).
+
+Run: python -u run_retention_sweep.py --data-root data --execute
+Omit --execute to print the plan without training.
+
+17 retention settings: 0.90 down to 0.10 in increments of 0.05.
+Each setting independently trains seeds 1..10, for 170 runs total.
+All runs use the original dense VGG16-BN / CIFAR-10 pipeline and SGD settings.
+No mask is applied to the model, no compaction, no sparse training.
+Each run resets Python/NumPy/Torch seeds and reconstructs loaders and model.
+The data split also follows the run seed, matching the original loader.
+deterministic=False matches the v1.1 dense detection baseline; identical
+seeds are paired across retention settings but bitwise GPU reproducibility
+is not guaranteed. initial_state_sha256 records initialization equivalence.
+
+Detection: normalized Hamming <= 0.1 for all four comparisons within five
+consecutive masks, observed before training at completed epochs 0..159.
+Return immediately upon detection; no further training or test evaluation.
+If not detected, finish 160 training epochs, record detected=false and a null
+detection_epoch. As in the original, there is no observation at epoch 160.
+Keep the original strict BN threshold including cutoff ties; record actual
+retention and empty layers. Initial tied BN weights can produce an empty
+mask at epoch 0; this inherited behavior is intentionally preserved.
+Jaccard distances are supplementary and do not affect detection.
+
+Results: per-run config.json, observations.csv, epochs.csv, summary.json,
+and stable_mask.pt when detected. No large model checkpoints are saved.
+The latest status is results/progress.json; summaries are results/summaries.json.
+Re-running skips runs with summary.json. Incomplete runs are preserved under
+an _incomplete_ suffix and restarted from their initial seed.
+RUNNING.lock prevents concurrent launches. After an abrupt process termination,
+verify that no runner is alive before removing a stale RUNNING.lock.
+
+Validation: test_retention_runner.py checks immediate stop, maximum-epoch
+fallback, model preservation by observation, and Jaccard boundary behavior.

@@ -1,0 +1,9 @@
+{
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5050",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "source_commit": "d762e64b65f4059a315336cdca5fdbfc7732ace9",
+  "deterministic_requested": false,
+  "data_root": "C:\\Users\\\u95a2\u672c\u3000\u5de7\\Documents\\Codex\\2026-11-24\\vw\\outputs\\earlybird-ts-retention-sweep\\data"
+}

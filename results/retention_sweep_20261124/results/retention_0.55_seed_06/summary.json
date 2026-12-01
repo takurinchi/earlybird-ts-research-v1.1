@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "seed": 6,
+  "retention": 0.55,
+  "detected": true,
+  "detection_epoch": 30,
+  "completed_epochs": 30,
+  "last_observed_epoch": 30,
+  "actual_retention": 0.5499526262283325,
+  "training_seconds": 558.639622900002,
+  "elapsed_seconds": 585.9196625000004,
+  "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+  "validation": {
+    "loss": 0.41155365600585936,
+    "accuracy": 0.8764,
+    "f1_macro": 0.874608584975826
+  },
+  "sparsification_applied": false
+}

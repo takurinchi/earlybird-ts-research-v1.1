@@ -1,0 +1,55 @@
+{
+  "source_repository": "https://github.com/takurinchi/earlybird-ts-research-v1.1",
+  "source_commit": "d762e64b65f4059a315336cdca5fdbfc7732ace9",
+  "source_directory": "source_snapshot",
+  "retention_rates": [
+    0.9,
+    0.85,
+    0.8,
+    0.75,
+    0.7,
+    0.65,
+    0.6,
+    0.55,
+    0.5,
+    0.45,
+    0.4,
+    0.35,
+    0.3,
+    0.25,
+    0.2,
+    0.15,
+    0.1
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "total_runs": 170,
+  "apply_sparsification": false,
+  "stop_on_detection": true,
+  "max_epochs": 160,
+  "undetected_policy": "record_not_detected_and_continue",
+  "detector": {
+    "threshold": 0.1,
+    "mask_window": 5,
+    "metric": "normalized_hamming"
+  },
+  "additional_metrics": [
+    "actual_retention_rate",
+    "detection_epoch",
+    "detected",
+    "elapsed_seconds",
+    "mask_distances",
+    "jaccard_distance"
+  ],
+  "implementation_status": "implemented_tests_passed"
+}

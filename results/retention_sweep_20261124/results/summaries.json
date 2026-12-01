@@ -1,0 +1,3232 @@
+[
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 99.35763960000003,
+    "elapsed_seconds": 107.40543120000001,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.6799589874267579,
+      "accuracy": 0.772,
+      "f1_macro": 0.7715565073436196
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 94.22434299999998,
+    "elapsed_seconds": 100.66885969999998,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.7245456176757813,
+      "accuracy": 0.765,
+      "f1_macro": 0.7588754753741993
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 96.56449909999992,
+    "elapsed_seconds": 103.02491090000001,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.6266305786132812,
+      "accuracy": 0.7874,
+      "f1_macro": 0.789432092168811
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 116.57246829999997,
+    "elapsed_seconds": 124.16833589999999,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.6015509628295899,
+      "accuracy": 0.794,
+      "f1_macro": 0.8008414326616057
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 94.6346279999999,
+    "elapsed_seconds": 101.13381449999997,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.6580201553344727,
+      "accuracy": 0.7834,
+      "f1_macro": 0.785933700223087
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 111.56472389999999,
+    "elapsed_seconds": 118.72001,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.5549110168457031,
+      "accuracy": 0.809,
+      "f1_macro": 0.8070747826533589
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 92.79500949999999,
+    "elapsed_seconds": 99.0867502000001,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.7777440887451171,
+      "accuracy": 0.7458,
+      "f1_macro": 0.731183196699462
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 111.19050100000004,
+    "elapsed_seconds": 118.30133609999984,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.6124376083374024,
+      "accuracy": 0.7956,
+      "f1_macro": 0.7952291817779629
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 5,
+    "completed_epochs": 5,
+    "last_observed_epoch": 5,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 93.11352360000024,
+    "elapsed_seconds": 99.40378129999999,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.7454358032226562,
+      "accuracy": 0.749,
+      "f1_macro": 0.7478708594503517
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.9,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8998579382896423,
+    "training_seconds": 111.33478290000039,
+    "elapsed_seconds": 118.43177620000006,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.6266357391357422,
+      "accuracy": 0.7912,
+      "f1_macro": 0.7892518198329322
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.36273149999988,
+    "elapsed_seconds": 118.45816889999992,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.5200111686706543,
+      "accuracy": 0.8264,
+      "f1_macro": 0.8256010660370858
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.39236840000012,
+    "elapsed_seconds": 118.5079095000001,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.6242568222045899,
+      "accuracy": 0.7908,
+      "f1_macro": 0.7903501394271972
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.4245355999999,
+    "elapsed_seconds": 118.56185690000007,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.5835941619873047,
+      "accuracy": 0.796,
+      "f1_macro": 0.7941538220429756
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.56930780000016,
+    "elapsed_seconds": 118.80119390000004,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.564584439086914,
+      "accuracy": 0.8028,
+      "f1_macro": 0.8021523562965885
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 8,
+    "completed_epochs": 8,
+    "last_observed_epoch": 8,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 148.72477200000003,
+    "elapsed_seconds": 157.5820569,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.49020490417480467,
+      "accuracy": 0.8384,
+      "f1_macro": 0.8429169586721196
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 130.03880939999976,
+    "elapsed_seconds": 137.98813700000005,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.4901910369873047,
+      "accuracy": 0.834,
+      "f1_macro": 0.8310628040155844
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.4684355999998,
+    "elapsed_seconds": 118.54867250000007,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.5114586654663086,
+      "accuracy": 0.8206,
+      "f1_macro": 0.8174388456619373
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.3316007999997,
+    "elapsed_seconds": 118.41633749999983,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.6196878723144531,
+      "accuracy": 0.7928,
+      "f1_macro": 0.7918941931767234
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.35844980000047,
+    "elapsed_seconds": 118.45721189999995,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.5713569061279297,
+      "accuracy": 0.8028,
+      "f1_macro": 0.802503200944229
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.85,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.8499053120613098,
+    "training_seconds": 111.1415807999997,
+    "elapsed_seconds": 118.27052809999986,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.6145129791259766,
+      "accuracy": 0.7938,
+      "f1_macro": 0.7961213360947802
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 463.8364081999998,
+    "elapsed_seconds": 486.82376620000014,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.3730509521484375,
+      "accuracy": 0.888,
+      "f1_macro": 0.8874140898918792
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 464.46613030000117,
+    "elapsed_seconds": 487.52716929999997,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.40696232681274414,
+      "accuracy": 0.878,
+      "f1_macro": 0.8773279258021814
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 130.06080550000024,
+    "elapsed_seconds": 138.00120719999995,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.5898263412475586,
+      "accuracy": 0.8052,
+      "f1_macro": 0.80352174090857
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 23,
+    "completed_epochs": 23,
+    "last_observed_epoch": 23,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 426.76173570000265,
+    "elapsed_seconds": 448.11433819999957,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.43097142944335937,
+      "accuracy": 0.8664,
+      "f1_macro": 0.8670951075354573
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 22,
+    "completed_epochs": 22,
+    "last_observed_epoch": 22,
+    "actual_retention": 0.7997159361839294,
+    "training_seconds": 408.0787360000013,
+    "elapsed_seconds": 428.55047320000085,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.5152475326538086,
+      "accuracy": 0.8436,
+      "f1_macro": 0.8429743595131661
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 22,
+    "completed_epochs": 22,
+    "last_observed_epoch": 22,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 408.294808800003,
+    "elapsed_seconds": 428.77342640000006,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.43953877258300783,
+      "accuracy": 0.8674,
+      "f1_macro": 0.8673663691316307
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 130.03291680000075,
+    "elapsed_seconds": 137.96892860000025,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.6615539672851563,
+      "accuracy": 0.7778,
+      "f1_macro": 0.7789140758375137
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 23,
+    "completed_epochs": 23,
+    "last_observed_epoch": 23,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 427.1839934999998,
+    "elapsed_seconds": 448.59335030000057,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.43984579315185546,
+      "accuracy": 0.8656,
+      "f1_macro": 0.8635928034046358
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 446.5816816000006,
+    "elapsed_seconds": 468.84851549999985,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4414419281005859,
+      "accuracy": 0.868,
+      "f1_macro": 0.8687434451335598
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.8,
+    "detected": true,
+    "detection_epoch": 23,
+    "completed_epochs": 23,
+    "last_observed_epoch": 23,
+    "actual_retention": 0.7999526262283325,
+    "training_seconds": 426.7680980999994,
+    "elapsed_seconds": 448.149281,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.397447673034668,
+      "accuracy": 0.8724,
+      "f1_macro": 0.8705879612190073
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 482.80667119999544,
+    "elapsed_seconds": 506.8076682000001,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.4423652282714844,
+      "accuracy": 0.868,
+      "f1_macro": 0.867910259147545
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 502.01853630000096,
+    "elapsed_seconds": 526.6949947000003,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4251511993408203,
+      "accuracy": 0.8764,
+      "f1_macro": 0.8750363638381415
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 502.4326657999991,
+    "elapsed_seconds": 527.2781114999998,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.6181409622192383,
+      "accuracy": 0.8286,
+      "f1_macro": 0.8277399111434525
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 482.6577795000003,
+    "elapsed_seconds": 506.5714286000002,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.4324113525390625,
+      "accuracy": 0.8708,
+      "f1_macro": 0.8698562730836178
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 502.32222539999566,
+    "elapsed_seconds": 527.1148356000012,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.39858942337036135,
+      "accuracy": 0.8816,
+      "f1_macro": 0.882672095783532
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 504.575147800002,
+    "elapsed_seconds": 529.5145975999985,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.4018557914733887,
+      "accuracy": 0.8752,
+      "f1_macro": 0.8735341918295724
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 465.6608168000039,
+    "elapsed_seconds": 488.7440845000001,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4693098083496094,
+      "accuracy": 0.8612,
+      "f1_macro": 0.861074188394149
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 502.3606992000041,
+    "elapsed_seconds": 527.1074142000016,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.4068271759033203,
+      "accuracy": 0.881,
+      "f1_macro": 0.8821779902850759
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 521.1756682000032,
+    "elapsed_seconds": 546.7717489000006,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.3828747283935547,
+      "accuracy": 0.8848,
+      "f1_macro": 0.8855357807800468
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.75,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.7497632503509521,
+    "training_seconds": 539.1387613999959,
+    "elapsed_seconds": 565.6123807000004,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.42461580200195315,
+      "accuracy": 0.8742,
+      "f1_macro": 0.8737207362577932
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 539.8798227999978,
+    "elapsed_seconds": 566.3175885,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.4144677223205566,
+      "accuracy": 0.881,
+      "f1_macro": 0.8807131723329098
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 539.6194703000019,
+    "elapsed_seconds": 566.0136616,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.3607702537536621,
+      "accuracy": 0.8902,
+      "f1_macro": 0.8898098616271367
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 502.0320885999936,
+    "elapsed_seconds": 526.8394253999995,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4666193130493164,
+      "accuracy": 0.8644,
+      "f1_macro": 0.8625753872533629
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 557.2910074000029,
+    "elapsed_seconds": 584.5640619999995,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.4582874069213867,
+      "accuracy": 0.8688,
+      "f1_macro": 0.8683147453017084
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 502.37670650000473,
+    "elapsed_seconds": 527.1415861000005,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.3744778228759766,
+      "accuracy": 0.8868,
+      "f1_macro": 0.8885085122095149
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 539.237786599997,
+    "elapsed_seconds": 565.7138287000016,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.49366202392578123,
+      "accuracy": 0.86,
+      "f1_macro": 0.86081642629365
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 539.2770612999957,
+    "elapsed_seconds": 565.7867975999998,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4291580139160156,
+      "accuracy": 0.8682,
+      "f1_macro": 0.8691949686479893
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 501.73980160000065,
+    "elapsed_seconds": 526.4957600000016,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.5406707336425781,
+      "accuracy": 0.8508,
+      "f1_macro": 0.8559969020910563
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 520.3586739000002,
+    "elapsed_seconds": 545.9453329000007,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4066349594116211,
+      "accuracy": 0.8836,
+      "f1_macro": 0.8817328666503412
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.7,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6998106241226196,
+    "training_seconds": 539.9358940999882,
+    "elapsed_seconds": 566.3509139000016,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.42014462356567384,
+      "accuracy": 0.8752,
+      "f1_macro": 0.874207721522338
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 577.5001353999978,
+    "elapsed_seconds": 605.5828091000003,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.3819761947631836,
+      "accuracy": 0.8872,
+      "f1_macro": 0.8855035769772848
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 558.5122171000075,
+    "elapsed_seconds": 585.7858745000012,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.44256456909179687,
+      "accuracy": 0.865,
+      "f1_macro": 0.8630076821086877
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 539.0756173000118,
+    "elapsed_seconds": 565.4865972999978,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4528808235168457,
+      "accuracy": 0.8672,
+      "f1_macro": 0.8690311733950079
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 520.8961091999918,
+    "elapsed_seconds": 546.4578834000022,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.4524866012573242,
+      "accuracy": 0.8648,
+      "f1_macro": 0.8668288885630708
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 557.8681118999957,
+    "elapsed_seconds": 585.1050891000014,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.4242907638549805,
+      "accuracy": 0.8768,
+      "f1_macro": 0.877431757207183
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 539.0674549999858,
+    "elapsed_seconds": 565.5033844999998,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.4434398193359375,
+      "accuracy": 0.8668,
+      "f1_macro": 0.866346225350713
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 539.2977134000066,
+    "elapsed_seconds": 565.7234315999995,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.500973745727539,
+      "accuracy": 0.8534,
+      "f1_macro": 0.8560007729942081
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 539.9413829999976,
+    "elapsed_seconds": 566.439714600001,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.4455289245605469,
+      "accuracy": 0.8686,
+      "f1_macro": 0.8675816824984972
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 558.7930397000018,
+    "elapsed_seconds": 586.0958633000009,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.5259892150878906,
+      "accuracy": 0.8498,
+      "f1_macro": 0.850203614713477
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.65,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.6498579382896423,
+    "training_seconds": 539.9390113999943,
+    "elapsed_seconds": 566.2884281000006,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.36414923706054686,
+      "accuracy": 0.89,
+      "f1_macro": 0.890477842960302
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 559.109313600009,
+    "elapsed_seconds": 586.4007797999984,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.39430013961791993,
+      "accuracy": 0.8818,
+      "f1_macro": 0.8818248504918292
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 540.8463213999967,
+    "elapsed_seconds": 567.3584287000012,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4132827651977539,
+      "accuracy": 0.8782,
+      "f1_macro": 0.8789601003669623
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 576.8052822999998,
+    "elapsed_seconds": 605.0268303000012,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.43688833770751956,
+      "accuracy": 0.8772,
+      "f1_macro": 0.8762511259911211
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 520.8024910000058,
+    "elapsed_seconds": 546.380142500002,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.450014022064209,
+      "accuracy": 0.8612,
+      "f1_macro": 0.8643275119232054
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 576.5284689000073,
+    "elapsed_seconds": 604.632525699999,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.5085940513610839,
+      "accuracy": 0.8594,
+      "f1_macro": 0.8619301067785253
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 575.7774955000132,
+    "elapsed_seconds": 603.9046575000029,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.5081798805236817,
+      "accuracy": 0.856,
+      "f1_macro": 0.8577268991417564
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 520.6755308000174,
+    "elapsed_seconds": 546.3177309999992,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.432818009185791,
+      "accuracy": 0.8696,
+      "f1_macro": 0.8681769480699988
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 557.664840700003,
+    "elapsed_seconds": 584.909515899999,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.4068528648376465,
+      "accuracy": 0.8834,
+      "f1_macro": 0.8834397748438908
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 557.9544897000014,
+    "elapsed_seconds": 585.2287036999987,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4848808074951172,
+      "accuracy": 0.8604,
+      "f1_macro": 0.8602401172988736
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.6,
+    "detected": true,
+    "detection_epoch": 32,
+    "completed_epochs": 32,
+    "last_observed_epoch": 32,
+    "actual_retention": 0.5999053120613098,
+    "training_seconds": 595.7079032000001,
+    "elapsed_seconds": 624.7405763999996,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.4066535713195801,
+      "accuracy": 0.8828,
+      "f1_macro": 0.8816131286342479
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 539.9377172999993,
+    "elapsed_seconds": 566.4091630000003,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.5236331237792968,
+      "accuracy": 0.851,
+      "f1_macro": 0.8498808021050172
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 539.7375322000044,
+    "elapsed_seconds": 566.1656394999991,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4199074417114258,
+      "accuracy": 0.876,
+      "f1_macro": 0.8752005457695848
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 577.452154700004,
+    "elapsed_seconds": 605.5531641999987,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4725711227416992,
+      "accuracy": 0.8646,
+      "f1_macro": 0.8662913244564452
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 540.8185898999909,
+    "elapsed_seconds": 567.2726503999984,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.41957613143920897,
+      "accuracy": 0.8732,
+      "f1_macro": 0.8728259103617002
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 557.3539184000037,
+    "elapsed_seconds": 584.7077269999972,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.4566168785095215,
+      "accuracy": 0.868,
+      "f1_macro": 0.8685197830626527
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 558.639622900002,
+    "elapsed_seconds": 585.9196625000004,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.41155365600585936,
+      "accuracy": 0.8764,
+      "f1_macro": 0.874608584975826
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 520.959190000005,
+    "elapsed_seconds": 546.5671432000017,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.3516367202758789,
+      "accuracy": 0.8916,
+      "f1_macro": 0.891822313894971
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 520.7173214000286,
+    "elapsed_seconds": 546.3168770999982,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.40528691635131836,
+      "accuracy": 0.8808,
+      "f1_macro": 0.8811151001694879
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 557.967414599967,
+    "elapsed_seconds": 585.2681220000013,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.41949571685791015,
+      "accuracy": 0.8702,
+      "f1_macro": 0.870252229716292
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.55,
+    "detected": true,
+    "detection_epoch": 31,
+    "completed_epochs": 31,
+    "last_observed_epoch": 31,
+    "actual_retention": 0.5499526262283325,
+    "training_seconds": 577.2861394999854,
+    "elapsed_seconds": 605.3991468000022,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.41214305419921876,
+      "accuracy": 0.885,
+      "f1_macro": 0.8839236225255936
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 557.9362154000191,
+    "elapsed_seconds": 585.2478648000033,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.38599936599731444,
+      "accuracy": 0.888,
+      "f1_macro": 0.8871184548772394
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 557.6985771000182,
+    "elapsed_seconds": 584.9557662000007,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4579434867858887,
+      "accuracy": 0.8678,
+      "f1_macro": 0.8638473784195015
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.4995265007019043,
+    "training_seconds": 521.2584710999872,
+    "elapsed_seconds": 546.8531743000058,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.471094066619873,
+      "accuracy": 0.8608,
+      "f1_macro": 0.857929208582088
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 540.6355809000015,
+    "elapsed_seconds": 567.0712742000032,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.45035601043701173,
+      "accuracy": 0.8646,
+      "f1_macro": 0.8626784505910084
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 540.5748190999948,
+    "elapsed_seconds": 567.0083183000024,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.37491134262084963,
+      "accuracy": 0.8884,
+      "f1_macro": 0.8902387732534146
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 557.707935099992,
+    "elapsed_seconds": 584.9761485999989,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.3928223358154297,
+      "accuracy": 0.8832,
+      "f1_macro": 0.8823205671591694
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 540.2774194000012,
+    "elapsed_seconds": 566.6911171000029,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.3921991142272949,
+      "accuracy": 0.8778,
+      "f1_macro": 0.8775586785531869
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 520.0522112000108,
+    "elapsed_seconds": 545.7364845999982,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.4274261573791504,
+      "accuracy": 0.8722,
+      "f1_macro": 0.8715647172451204
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 558.0232979999928,
+    "elapsed_seconds": 585.3895265999963,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4147067611694336,
+      "accuracy": 0.8796,
+      "f1_macro": 0.8782412745717594
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.5,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.49976325035095215,
+    "training_seconds": 501.7858141999968,
+    "elapsed_seconds": 526.5049328000023,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.5003153030395507,
+      "accuracy": 0.859,
+      "f1_macro": 0.8598112493065111
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 538.8697549999924,
+    "elapsed_seconds": 565.3670720000009,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.46746118698120115,
+      "accuracy": 0.8626,
+      "f1_macro": 0.8612502285435207
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 539.6943345000109,
+    "elapsed_seconds": 566.1640201000046,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4789817497253418,
+      "accuracy": 0.8622,
+      "f1_macro": 0.8622197498419262
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 539.2047204999617,
+    "elapsed_seconds": 565.6224464999977,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4296195373535156,
+      "accuracy": 0.8678,
+      "f1_macro": 0.868782854157607
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 519.8172617000018,
+    "elapsed_seconds": 545.3675134000005,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.467067822265625,
+      "accuracy": 0.8588,
+      "f1_macro": 0.8610667729864598
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 537.9737467000014,
+    "elapsed_seconds": 564.372068800003,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.3691707702636719,
+      "accuracy": 0.883,
+      "f1_macro": 0.8845874845947812
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 520.4313726999899,
+    "elapsed_seconds": 546.0126435999991,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.3776016792297363,
+      "accuracy": 0.8824,
+      "f1_macro": 0.8815269509542913
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 521.3727477000066,
+    "elapsed_seconds": 547.0056086999975,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4534880386352539,
+      "accuracy": 0.8706,
+      "f1_macro": 0.8719387086705153
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 30,
+    "completed_epochs": 30,
+    "last_observed_epoch": 30,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 557.6742327000029,
+    "elapsed_seconds": 584.944442,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.4279015121459961,
+      "accuracy": 0.881,
+      "f1_macro": 0.8810508076086794
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 484.6707614000261,
+    "elapsed_seconds": 508.65327080000134,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4369032409667969,
+      "accuracy": 0.8722,
+      "f1_macro": 0.871203379103003
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.45,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.44981059432029724,
+    "training_seconds": 539.1525908000185,
+    "elapsed_seconds": 565.6155551999982,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.42478255462646486,
+      "accuracy": 0.8786,
+      "f1_macro": 0.8798925752325761
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 28,
+    "completed_epochs": 28,
+    "last_observed_epoch": 28,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 520.5088851999972,
+    "elapsed_seconds": 546.1163591000004,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.42760874176025393,
+      "accuracy": 0.874,
+      "f1_macro": 0.8748523212904391
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 502.22881680000137,
+    "elapsed_seconds": 526.992806299997,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.3914830795288086,
+      "accuracy": 0.8856,
+      "f1_macro": 0.8845369193907521
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 502.3729688999956,
+    "elapsed_seconds": 527.1145346999983,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.5006805847167969,
+      "accuracy": 0.8554,
+      "f1_macro": 0.8552734059840565
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 502.2997352000093,
+    "elapsed_seconds": 527.1089468999999,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.3850534690856934,
+      "accuracy": 0.8854,
+      "f1_macro": 0.8849296979368658
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 29,
+    "completed_epochs": 29,
+    "last_observed_epoch": 29,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 538.8949349999893,
+    "elapsed_seconds": 565.3164113000021,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.4372266098022461,
+      "accuracy": 0.8748,
+      "f1_macro": 0.8766577614412887
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 465.5561952999924,
+    "elapsed_seconds": 488.6912295000002,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.4083086639404297,
+      "accuracy": 0.8764,
+      "f1_macro": 0.8743380473200476
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 501.64027529998566,
+    "elapsed_seconds": 526.4048369999946,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.3618288009643555,
+      "accuracy": 0.885,
+      "f1_macro": 0.8852780757367963
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 464.4968168000123,
+    "elapsed_seconds": 487.60134059999837,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.45229618911743164,
+      "accuracy": 0.8684,
+      "f1_macro": 0.8676667325209847
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 483.389732599986,
+    "elapsed_seconds": 507.3073236000055,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.43981850509643555,
+      "accuracy": 0.866,
+      "f1_macro": 0.8645648268192424
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.4,
+    "detected": true,
+    "detection_epoch": 27,
+    "completed_epochs": 27,
+    "last_observed_epoch": 27,
+    "actual_retention": 0.3998579680919647,
+    "training_seconds": 501.51595129998896,
+    "elapsed_seconds": 526.2730761000057,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.47117230682373046,
+      "accuracy": 0.8682,
+      "f1_macro": 0.8685913715598211
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 464.62971039999684,
+    "elapsed_seconds": 487.73968190000596,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.4243509857177734,
+      "accuracy": 0.8788,
+      "f1_macro": 0.879786712517177
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 483.9165071999814,
+    "elapsed_seconds": 507.8028964000041,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4347452682495117,
+      "accuracy": 0.8662,
+      "f1_macro": 0.8635600778311978
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 447.55335399998876,
+    "elapsed_seconds": 469.8382801999978,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4706408218383789,
+      "accuracy": 0.8614,
+      "f1_macro": 0.8598265062589079
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 484.79946799999016,
+    "elapsed_seconds": 508.9134918999989,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.4061476806640625,
+      "accuracy": 0.8752,
+      "f1_macro": 0.8762435829973898
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 465.62837459998264,
+    "elapsed_seconds": 488.6803243000031,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.45149906463623046,
+      "accuracy": 0.8654,
+      "f1_macro": 0.8676006495798243
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 483.81826519999595,
+    "elapsed_seconds": 507.75526259999606,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.42108047637939455,
+      "accuracy": 0.8724,
+      "f1_macro": 0.8720640463958522
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 465.2304602999866,
+    "elapsed_seconds": 488.3541871999987,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4757738006591797,
+      "accuracy": 0.8628,
+      "f1_macro": 0.863823984082817
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 464.4170061000041,
+    "elapsed_seconds": 487.5608138000025,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.39238082733154295,
+      "accuracy": 0.88,
+      "f1_macro": 0.8803853305449045
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 446.7932071000032,
+    "elapsed_seconds": 469.0396926999965,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.49337296295166017,
+      "accuracy": 0.8506,
+      "f1_macro": 0.8490452683577532
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.35,
+    "detected": true,
+    "detection_epoch": 26,
+    "completed_epochs": 26,
+    "last_observed_epoch": 26,
+    "actual_retention": 0.3499053120613098,
+    "training_seconds": 483.44884810000076,
+    "elapsed_seconds": 507.3183351999978,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.42165380096435545,
+      "accuracy": 0.8818,
+      "f1_macro": 0.8807032093380327
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 23,
+    "completed_epochs": 23,
+    "last_observed_epoch": 23,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 428.2790586000119,
+    "elapsed_seconds": 449.6795887000044,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.4041393569946289,
+      "accuracy": 0.8758,
+      "f1_macro": 0.8750226158257988
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 25,
+    "completed_epochs": 25,
+    "last_observed_epoch": 25,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 465.3413858999993,
+    "elapsed_seconds": 488.46517889999814,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.44141489868164063,
+      "accuracy": 0.8692,
+      "f1_macro": 0.8684306064589163
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 446.9326037999999,
+    "elapsed_seconds": 469.14752299999964,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.46023148651123047,
+      "accuracy": 0.8602,
+      "f1_macro": 0.8599505359897435
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 446.4971240000159,
+    "elapsed_seconds": 468.7374947999997,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.43738011627197265,
+      "accuracy": 0.862,
+      "f1_macro": 0.8622325123735705
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 446.1970688000001,
+    "elapsed_seconds": 468.4628464000052,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.37486846313476563,
+      "accuracy": 0.8872,
+      "f1_macro": 0.888832993438812
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 22,
+    "completed_epochs": 22,
+    "last_observed_epoch": 22,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 410.236476699989,
+    "elapsed_seconds": 430.93569439999555,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.4631427947998047,
+      "accuracy": 0.8602,
+      "f1_macro": 0.8604323656966123
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 446.93614049997996,
+    "elapsed_seconds": 469.2875520000016,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4787100845336914,
+      "accuracy": 0.859,
+      "f1_macro": 0.8606526858086394
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 22,
+    "completed_epochs": 22,
+    "last_observed_epoch": 22,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 410.579290099995,
+    "elapsed_seconds": 431.20293500000116,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.3847511169433594,
+      "accuracy": 0.8832,
+      "f1_macro": 0.8825888525842496
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 23,
+    "completed_epochs": 23,
+    "last_observed_epoch": 23,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 428.7361690999969,
+    "elapsed_seconds": 450.1421202999991,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.5852852340698242,
+      "accuracy": 0.8368,
+      "f1_macro": 0.838860066351856
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.3,
+    "detected": true,
+    "detection_epoch": 24,
+    "completed_epochs": 24,
+    "last_observed_epoch": 24,
+    "actual_retention": 0.2999526560306549,
+    "training_seconds": 446.69379020000633,
+    "elapsed_seconds": 468.9023371999938,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.44883561935424804,
+      "accuracy": 0.8686,
+      "f1_macro": 0.8676112364004676
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 18,
+    "completed_epochs": 18,
+    "last_observed_epoch": 18,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 335.10313819998555,
+    "elapsed_seconds": 352.30840850000095,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.4306786071777344,
+      "accuracy": 0.8632,
+      "f1_macro": 0.8615541776442648
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 20,
+    "completed_epochs": 20,
+    "last_observed_epoch": 20,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 372.46047520000866,
+    "elapsed_seconds": 391.39338449999923,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.4001440628051758,
+      "accuracy": 0.876,
+      "f1_macro": 0.8755487768326334
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 20,
+    "completed_epochs": 20,
+    "last_observed_epoch": 20,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 371.59898910001357,
+    "elapsed_seconds": 390.468397800003,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.4258867820739746,
+      "accuracy": 0.867,
+      "f1_macro": 0.8678837206854736
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 22,
+    "completed_epochs": 22,
+    "last_observed_epoch": 22,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 409.3729597999845,
+    "elapsed_seconds": 429.93178339999577,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.5532021392822266,
+      "accuracy": 0.8396,
+      "f1_macro": 0.8379611641752961
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 19,
+    "completed_epochs": 19,
+    "last_observed_epoch": 19,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 354.93270899999334,
+    "elapsed_seconds": 373.0840499000042,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.4472813446044922,
+      "accuracy": 0.8646,
+      "f1_macro": 0.8685819200383749
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 19,
+    "completed_epochs": 19,
+    "last_observed_epoch": 19,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 354.2917451999965,
+    "elapsed_seconds": 372.4114541000017,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.43351614379882814,
+      "accuracy": 0.8646,
+      "f1_macro": 0.8645387493135728
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 19,
+    "completed_epochs": 19,
+    "last_observed_epoch": 19,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 354.22906320000766,
+    "elapsed_seconds": 372.28878760000225,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.4149008499145508,
+      "accuracy": 0.8682,
+      "f1_macro": 0.8698026835532134
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 19,
+    "completed_epochs": 19,
+    "last_observed_epoch": 19,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 354.62172059998557,
+    "elapsed_seconds": 372.8079055999988,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.46887516174316407,
+      "accuracy": 0.8606,
+      "f1_macro": 0.8613678212313631
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 19,
+    "completed_epochs": 19,
+    "last_observed_epoch": 19,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 353.75461659999564,
+    "elapsed_seconds": 371.80045139999856,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.4448692352294922,
+      "accuracy": 0.8596,
+      "f1_macro": 0.8552624009485875
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.25,
+    "detected": true,
+    "detection_epoch": 20,
+    "completed_epochs": 20,
+    "last_observed_epoch": 20,
+    "actual_retention": 0.24976325035095215,
+    "training_seconds": 372.48904380001477,
+    "elapsed_seconds": 391.4014947999967,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.4224107391357422,
+      "accuracy": 0.8688,
+      "f1_macro": 0.8667203057736185
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 12,
+    "completed_epochs": 12,
+    "last_observed_epoch": 12,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 223.3826398999954,
+    "elapsed_seconds": 235.52945660000114,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.45305769577026367,
+      "accuracy": 0.8464,
+      "f1_macro": 0.8460732923843706
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 9,
+    "completed_epochs": 9,
+    "last_observed_epoch": 9,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 167.75625970002147,
+    "elapsed_seconds": 177.47760339999513,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.5388235031127929,
+      "accuracy": 0.8254,
+      "f1_macro": 0.8257953456375183
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 10,
+    "completed_epochs": 10,
+    "last_observed_epoch": 10,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 186.29632709999714,
+    "elapsed_seconds": 196.79375180000352,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.5612384567260742,
+      "accuracy": 0.8126,
+      "f1_macro": 0.8044366088171444
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 8,
+    "completed_epochs": 8,
+    "last_observed_epoch": 8,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 149.08686470000248,
+    "elapsed_seconds": 157.89875849999953,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.5508068496704102,
+      "accuracy": 0.8162,
+      "f1_macro": 0.8110433414718369
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 9,
+    "completed_epochs": 9,
+    "last_observed_epoch": 9,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 167.65646359999664,
+    "elapsed_seconds": 177.302268499996,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.5035537872314453,
+      "accuracy": 0.8338,
+      "f1_macro": 0.8335771566363842
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 10,
+    "completed_epochs": 10,
+    "last_observed_epoch": 10,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 186.30861889998778,
+    "elapsed_seconds": 196.79720710000402,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.48080704803466795,
+      "accuracy": 0.8402,
+      "f1_macro": 0.8375488725806435
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 9,
+    "completed_epochs": 9,
+    "last_observed_epoch": 9,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 167.5672385999933,
+    "elapsed_seconds": 177.21221779999905,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.5197038604736328,
+      "accuracy": 0.825,
+      "f1_macro": 0.8260538488857885
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 10,
+    "completed_epochs": 10,
+    "last_observed_epoch": 10,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 186.15182000002824,
+    "elapsed_seconds": 196.6244710000028,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.5179674865722657,
+      "accuracy": 0.8368,
+      "f1_macro": 0.8367423809343377
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 9,
+    "completed_epochs": 9,
+    "last_observed_epoch": 9,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 167.6597066999966,
+    "elapsed_seconds": 177.30742470000405,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.5357364654541016,
+      "accuracy": 0.8184,
+      "f1_macro": 0.8189760443598711
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.2,
+    "detected": true,
+    "detection_epoch": 9,
+    "completed_epochs": 9,
+    "last_observed_epoch": 9,
+    "actual_retention": 0.19981060922145844,
+    "training_seconds": 167.6147828000103,
+    "elapsed_seconds": 177.22456089999469,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.6140331695556641,
+      "accuracy": 0.8026,
+      "f1_macro": 0.808425876386335
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.24841690000903,
+    "elapsed_seconds": 138.23075529999915,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.5241778594970703,
+      "accuracy": 0.8236,
+      "f1_macro": 0.8255288367063909
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.48139299999457,
+    "elapsed_seconds": 138.44014289999905,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.5475555000305176,
+      "accuracy": 0.8108,
+      "f1_macro": 0.8086915783225702
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 131.34141209999507,
+    "elapsed_seconds": 139.3823618000024,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.7538032135009766,
+      "accuracy": 0.7564,
+      "f1_macro": 0.7621943153166449
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.58551890002855,
+    "elapsed_seconds": 138.5644231000042,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.6252165435791016,
+      "accuracy": 0.7924,
+      "f1_macro": 0.7852723563688425
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.73544909997145,
+    "elapsed_seconds": 138.74603609999758,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.6421125762939454,
+      "accuracy": 0.7862,
+      "f1_macro": 0.7873367292424269
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.40535679997993,
+    "elapsed_seconds": 138.379671600007,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.5181944778442383,
+      "accuracy": 0.8256,
+      "f1_macro": 0.8179324444035148
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.41729949998262,
+    "elapsed_seconds": 138.39183320000302,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.6516297241210938,
+      "accuracy": 0.7748,
+      "f1_macro": 0.7768608980755473
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.46967359997507,
+    "elapsed_seconds": 138.4623114999995,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.5211272232055664,
+      "accuracy": 0.8234,
+      "f1_macro": 0.823721292753308
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.60482229999616,
+    "elapsed_seconds": 138.61493779999728,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.5839616119384765,
+      "accuracy": 0.8094,
+      "f1_macro": 0.8081219582493556
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.15,
+    "detected": true,
+    "detection_epoch": 7,
+    "completed_epochs": 7,
+    "last_observed_epoch": 7,
+    "actual_retention": 0.14985795319080353,
+    "training_seconds": 130.59539889999724,
+    "elapsed_seconds": 138.59068860000116,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.7479487030029297,
+      "accuracy": 0.7602,
+      "f1_macro": 0.7658050461704008
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 1,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.71256150001136,
+    "elapsed_seconds": 80.17159490000631,
+    "initial_state_sha256": "9846575fa6d28140f472694b429efaa69de15909b6d5698141133fb43c753b70",
+    "validation": {
+      "loss": 0.7241780075073242,
+      "accuracy": 0.7512,
+      "f1_macro": 0.7379568985268528
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 2,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.64030810001714,
+    "elapsed_seconds": 80.11526209999283,
+    "initial_state_sha256": "1285834a5b59963e2c5d58c443c92e6972b3ae112a2b187ad60f9566c6774f68",
+    "validation": {
+      "loss": 0.5802164657592773,
+      "accuracy": 0.8016,
+      "f1_macro": 0.8010696330477659
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 3,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.59194779999962,
+    "elapsed_seconds": 80.04677879999508,
+    "initial_state_sha256": "b22b81fa7d44717bc59193d8009458367a6ae334ad0d2a044e5a1b915baad94f",
+    "validation": {
+      "loss": 0.8397034591674805,
+      "accuracy": 0.732,
+      "f1_macro": 0.7272515839732202
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 4,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 6,
+    "completed_epochs": 6,
+    "last_observed_epoch": 6,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 111.69800769998983,
+    "elapsed_seconds": 118.82781319999776,
+    "initial_state_sha256": "03cf8c353c24365f9a9b58e95085e57e2f9bbdc755a13b3e28e2a60e6b105b98",
+    "validation": {
+      "loss": 0.7040386245727539,
+      "accuracy": 0.7616,
+      "f1_macro": 0.7644068755052482
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 5,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.51468680001562,
+    "elapsed_seconds": 80.00131049999618,
+    "initial_state_sha256": "e3608744d148f3332d0564bff1c8a278a688a33e8fc597c4518e019154455c0b",
+    "validation": {
+      "loss": 0.6339256134033203,
+      "accuracy": 0.7826,
+      "f1_macro": 0.785592256049817
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 6,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.40935930001433,
+    "elapsed_seconds": 79.84260640000866,
+    "initial_state_sha256": "db483965b27ff92dfd15923443557f86c9e2b128be9dfc378340be6323b074d5",
+    "validation": {
+      "loss": 0.8525634735107422,
+      "accuracy": 0.6984,
+      "f1_macro": 0.6865686241801341
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 7,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.43430140000419,
+    "elapsed_seconds": 79.85394970000198,
+    "initial_state_sha256": "c2c4e5638e1b288865f04c5bdde0636cc5f21797062454549e29caa2a9ef5528",
+    "validation": {
+      "loss": 0.7110483413696289,
+      "accuracy": 0.7548,
+      "f1_macro": 0.7502338555960194
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 8,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.410197899997,
+    "elapsed_seconds": 79.83745739998994,
+    "initial_state_sha256": "4b71874100b08e5cf2dcf32085ee0b1fd594efa8cd75079c27a735d61da08ea4",
+    "validation": {
+      "loss": 0.9187243408203125,
+      "accuracy": 0.7148,
+      "f1_macro": 0.7225822399945867
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 9,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.57024659999297,
+    "elapsed_seconds": 79.99624839999888,
+    "initial_state_sha256": "7d92757610a9c08ddff11bac10a1a6700f44e55a50289340807629892b8313a0",
+    "validation": {
+      "loss": 0.6299628387451172,
+      "accuracy": 0.7796,
+      "f1_macro": 0.7802984874128239
+    },
+    "sparsification_applied": false
+  },
+  {
+    "status": "completed",
+    "seed": 10,
+    "retention": 0.1,
+    "detected": true,
+    "detection_epoch": 4,
+    "completed_epochs": 4,
+    "last_observed_epoch": 4,
+    "actual_retention": 0.09990530461072922,
+    "training_seconds": 74.59130469997763,
+    "elapsed_seconds": 80.04047490000085,
+    "initial_state_sha256": "37d64f993017d83208f66a45584913761ac5bdc511f842023959136bb0d45ee3",
+    "validation": {
+      "loss": 0.7459210556030273,
+      "accuracy": 0.7468,
+      "f1_macro": 0.7492150700147266
+    },
+    "sparsification_applied": false
+  }
+]
